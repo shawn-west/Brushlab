@@ -9,7 +9,7 @@ struct MotionSample {
 
 
 struct RecordingSession {
-    enum Side {
+    enum Side: String {
         case left
         case right
     }
