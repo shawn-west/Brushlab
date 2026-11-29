@@ -43,9 +43,15 @@ struct ContentView: View {
                     startTimer()
                 } else {statusView = "Timer started"; Timer.scheduledTimer(withTimeInterval: 2, repeats:true) {timer in statusView = "Active"}
                 }
-
+                
             }
             
+            Button("Export csv") {
+                if timer_on == false {
+                    recording.exportRecordings()
+                } else {statusView = "Timer started"; Timer.scheduledTimer(withTimeInterval: 2, repeats:true) {timer in statusView = "Active"}
+                }
+            }
         }
     }
 }
